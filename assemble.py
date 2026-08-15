@@ -71,7 +71,9 @@ def load_candidates(fragments_dir: pathlib.Path = FRAGMENTS_DIR) -> list[str]:
 
 
 def matches_skeleton(candidate: str) -> bool:
-    """Keep only strings that fit the half-key's visible structure."""
+    """Keep only filled-in strings that fit the half-key's visible structure."""
+    if "?" in candidate:
+        return False
     if any(ord(ch) < 32 for ch in candidate):
         return False
     if not candidate.startswith(TEMPLATE_PREFIX):

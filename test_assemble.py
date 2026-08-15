@@ -38,6 +38,9 @@ class AssembleTests(unittest.TestCase):
         )
 
     def test_skeleton_keeps_east_digit_six(self) -> None:
+        self.assertFalse(
+            assemble.matches_skeleton("31.278N75.779E@%???#????6*(?$Si")
+        )
         self.assertTrue(assemble.matches_skeleton("31.278N75.779E@%Gar#Naman6*(^$Si"))
         self.assertTrue(assemble.matches_skeleton("31.278N75.779E@%Gun#Sarun6*(^$Si"))
         self.assertTrue(assemble.matches_skeleton(assemble.RECOVERED_KEY))

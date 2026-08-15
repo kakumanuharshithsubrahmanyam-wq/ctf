@@ -50,6 +50,12 @@ class AssembleTests(unittest.TestCase):
         self.assertEqual(result["key"], assemble.RECOVERED_KEY)
         self.assertGreaterEqual(len(result["signal"]), 3)
 
+    def test_flag_wraps_recovered_key(self) -> None:
+        self.assertEqual(
+            assemble.FLAG,
+            "UNI6CTF{31.278N75.779E@%Gur#Saran6*(^$Si}",
+        )
+
     def test_recovered_key_fills_the_halfkey_wildcards(self) -> None:
         skeleton = "31.278N75.779E@%???#????6*(?$Si"
         key = assemble.RECOVERED_KEY

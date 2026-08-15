@@ -11,7 +11,13 @@ Not every fragment is useful. The west-longitude line, the extra `@G`
 prefix, the digit `5` variants, the `$Se` ending, and the CR/LF splice
 in `key5` are noise.
 
-## Recovered key
+## Flag
+
+```
+UNI6CTF{31.278N75.779E@%Gur#Saran6*(^$Si}
+```
+
+The inner payload is the recovered key:
 
 ```
 31.278N75.779E@%Gur#Saran6*(^$Si

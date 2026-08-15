@@ -21,6 +21,7 @@ import sys
 
 FRAGMENTS_DIR = pathlib.Path(__file__).with_name("fragments")
 RECOVERED_KEY = "31.278N75.779E@%Gur#Saran6*(^$Si"
+FLAG = f"UNI6CTF{{{RECOVERED_KEY}}}"
 
 # Half-key skeleton: 31.278N75.779E@%???#????6*(?$Si
 # The four '?' after '#' are incomplete — the real name field is five letters.
@@ -136,6 +137,9 @@ def main() -> int:
     print()
     print("Majority vote:")
     print(key)
+    print()
+    print("Flag:")
+    print(FLAG)
     return 0
 
 

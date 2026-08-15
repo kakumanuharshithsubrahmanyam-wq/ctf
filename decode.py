@@ -7,8 +7,8 @@ import re
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent
-# Cipher encodes lowercase "uniiixctf" then "that voice can never be chained"
-FLAG = "uni6ctf{that_voice_can_never_be_chained}"
+# The note's first sentence: "the recognition phrase is stop"
+FLAG = "uni6ctf{stop}"
 
 # Two letter-index slips on short words complete ordinary English:
 #   3//2 ("of"[2] = f) -> 3//1 ("of"[1] = o)  => "recognition"

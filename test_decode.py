@@ -33,10 +33,7 @@ class BookCipherTests(unittest.TestCase):
         self.assertTrue(intended.endswith("thisnote"))
 
     def test_flag_constant(self) -> None:
-        self.assertEqual(
-            decode.FLAG,
-            "uni6ctf{that_voice_can_never_be_chained}",
-        )
+        self.assertEqual(decode.FLAG, "uni6ctf{stop}")
 
     def test_lookup_bounds(self) -> None:
         self.assertEqual(decode.lookup(self.words, 23, 1), "v")

@@ -21,9 +21,10 @@ import sys
 
 FRAGMENTS_DIR = pathlib.Path(__file__).with_name("fragments")
 RECOVERED_KEY = "31.278N75.779E@%Gur#Saran6*(^$Si"
-# The key is a locator: 31.278N 75.779E is GNA University (Wikidata Q26157910).
-# Gur#Saran matches Chairman S. Gursaran Singh. UNI6CTF 1.0 flags use uni6{...}.
-FLAG = "uni6{GNA_UNIVERSITY}"
+# Locator only. Gursaran → GNA University is a decoy (campus on the same
+# pin, chairman's name). The place is Sri Hargobindgarh, named for Guru
+# Hargobind, the 6th Sikh Guru (Chhevin Patshahi) — the skeleton's digit 6.
+FLAG = "uni6{SRI_HARGOBINDGARH}"
 
 # Half-key skeleton: 31.278N75.779E@%???#????6*(?$Si
 # The four '?' after '#' are incomplete — the real name field is five letters.

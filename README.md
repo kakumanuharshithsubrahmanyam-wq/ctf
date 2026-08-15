@@ -17,25 +17,23 @@ in `key5` are noise.
 31.278N75.779E@%Gur#Saran6*(^$Si
 ```
 
-That string is the majority vote among candidates that still match the
-half-key skeleton. It also appears intact — Base64-encoded — in
-`fragments/key6.txt`. The name field is five letters (`Saran`), not the
-four `?` shown in the skeleton (“half give half find key”).
+`Gur#Saran` looks like Chairman S. Gursaran Singh of GNA University,
+which sits on the same pin. That pattern is a decoy: the challenge said
+not every pattern is real.
 
 ## OSINT
 
-`31.278N, 75.779E` is GNA University, Sri Hargobindgarh, Phagwara
-(Wikidata Q26157910: 31.278811°N, 75.779606°E). `Gur#Saran` matches
-Chairman S. Gursaran Singh. Decoy names (Naman, Sarun, Samar, Sarin)
-do not.
+`31.278N, 75.779E` is the village **Sri Hargobindgarh**, Phagwara
+tahsil, Kapurthala, Punjab — named for Guru Hargobind, the 6th Sikh
+Guru (Chhevin Patshahi). The skeleton’s fixed `6` matches that.
 
 ## Flag
 
 ```
-uni6{GNA_UNIVERSITY}
+uni6{SRI_HARGOBINDGARH}
 ```
 
-UNI6CTF 1.0’s rule book uses `uni6{...}`, not `UNI6CTF{...}`.
+UNI6CTF 1.0’s rule book uses `uni6{...}`.
 
 ## Run
 

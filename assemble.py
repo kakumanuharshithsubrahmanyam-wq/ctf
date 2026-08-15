@@ -22,8 +22,8 @@ import sys
 FRAGMENTS_DIR = pathlib.Path(__file__).with_name("fragments")
 RECOVERED_KEY = "31.278N75.779E@%Gur#Saran6*(^$Si"
 # The key is a locator: 31.278N 75.779E is GNA University (Wikidata Q26157910).
-# Gur#Saran matches Chairman S. Gursaran Singh. The flag is the place name.
-FLAG = "UNI6CTF{GNA_UNIVERSITY}"
+# Gur#Saran matches Chairman S. Gursaran Singh. UNI6CTF 1.0 flags use uni6{...}.
+FLAG = "uni6{GNA_UNIVERSITY}"
 
 # Half-key skeleton: 31.278N75.779E@%???#????6*(?$Si
 # The four '?' after '#' are incomplete — the real name field is five letters.

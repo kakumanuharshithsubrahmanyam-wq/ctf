@@ -32,8 +32,10 @@ do not.
 ## Flag
 
 ```
-UNI6CTF{GNA_UNIVERSITY}
+uni6{GNA_UNIVERSITY}
 ```
+
+UNI6CTF 1.0’s rule book uses `uni6{...}`, not `UNI6CTF{...}`.
 
 ## Run
 

@@ -7,8 +7,8 @@ import re
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent
-# The strip says the recognition phrase is "that voice" — the handbill's closing line.
-FLAG = "UNI6CTF{the_voice_of_a_free_people_can_never_be_silenced}"
+# First complete sentence of the book cipher: "the recognition phrase is stop"
+FLAG = "UNI6CTF{the_recognition_phrase_is_stop}"
 
 # Two letter-index slips on short words complete ordinary English:
 #   3//2 ("of"[2] = f) -> 3//1 ("of"[1] = o)  => "recognition"

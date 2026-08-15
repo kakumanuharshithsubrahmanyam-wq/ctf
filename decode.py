@@ -7,7 +7,8 @@ import re
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent
-FLAG = "UNI6CTF{that_voice_can_never_be_chained}"
+# The strip says the recognition phrase is "that voice" — the handbill's closing line.
+FLAG = "UNI6CTF{the_voice_of_a_free_people_can_never_be_silenced}"
 
 # Two letter-index slips on short words complete ordinary English:
 #   3//2 ("of"[2] = f) -> 3//1 ("of"[1] = o)  => "recognition"

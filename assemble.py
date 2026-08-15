@@ -21,10 +21,11 @@ import sys
 
 FRAGMENTS_DIR = pathlib.Path(__file__).with_name("fragments")
 RECOVERED_KEY = "31.278N75.779E@%Gur#Saran6*(^$Si"
-# Locator only. Gursaran → GNA University is a decoy (campus on the same
-# pin, chairman's name). The place is Sri Hargobindgarh, named for Guru
-# Hargobind, the 6th Sikh Guru (Chhevin Patshahi) — the skeleton's digit 6.
-FLAG = "uni6{SRI_HARGOBINDGARH}"
+# RAR password for inner.rar (H1–H7). Those JPEGs/WebPs are full of
+# decoy UNI6{...} strings. The real flag is the majority of three
+# near-miss Base64 payloads in H4: the three service chiefs in office
+# for the Sept 2016 Uri surgical strike.
+FLAG = "uni6{dalbir_singh_suhag_arup_raha_sunil_lanba_uri_surgical_strike}"
 
 # Half-key skeleton: 31.278N75.779E@%???#????6*(?$Si
 # The four '?' after '#' are incomplete — the real name field is five letters.

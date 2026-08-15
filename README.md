@@ -1,39 +1,48 @@
 # Fragmented key
 
-A complete key was split across several files, then mixed with decoys
-and a Base64 layer. The visible half is only a skeleton:
+The uploaded text files are only the first layer: a password, mixed with
+decoys, for `inner.rar`.
+
+## Layer 1 — RAR password
+
+Half-key skeleton:
 
 ```
 31.278N75.779E@%???#????6*(?$Si
 ```
 
-Not every fragment is useful. The west-longitude line, the extra `@G`
-prefix, the digit `5` variants, the `$Se` ending, and the CR/LF splice
-in `key5` are noise.
-
-## Recovered locator
+Majority vote among skeleton-matching payloads:
 
 ```
 31.278N75.779E@%Gur#Saran6*(^$Si
 ```
 
-`Gur#Saran` looks like Chairman S. Gursaran Singh of GNA University,
-which sits on the same pin. That pattern is a decoy: the challenge said
-not every pattern is real.
+That unlocks `inner.rar` → `secret/H1.jpg` … `H7.jpg`.
 
-## OSINT
+## Layer 2 — images
 
-`31.278N, 75.779E` is the village **Sri Hargobindgarh**, Phagwara
-tahsil, Kapurthala, Punjab — named for Guru Hargobind, the 6th Sikh
-Guru (Chhevin Patshahi). The skeleton’s fixed `6` matches that.
+The seven files are JPEGs/WebPs stuffed with decoy `UNI6{...}` strings
+(`TRY_AGAIN_NOT_THIS`, `DECOY_FLAG_KEEP_GOING`, `WRONG_PATH_5678`,
+`john_doe_is_not_the_flag`, fake hashes, etc.).
+
+H4 embeds three Base64 near-misses:
+
+```
+uni6{dalbir_singh_suhag_arup_raha_sunil_lanba_}
+uni6{dalbir_singh_suhag_arup_raha_sunil_lanba_uri_surgical_strike}
+uni6{dalbir_singh_sunil_lanba_uri_surgical_strike}
+```
+
+Same trick as the password fragments: one is truncated, one drops a
+name, one is complete. Majority vote is the three Indian service chiefs
+in office on 29 Sep 2016 (Uri surgical strike): General Dalbir Singh
+Suhag, Air Chief Marshal Arup Raha, Admiral Sunil Lanba.
 
 ## Flag
 
 ```
-uni6{SRI_HARGOBINDGARH}
+uni6{dalbir_singh_suhag_arup_raha_sunil_lanba_uri_surgical_strike}
 ```
-
-UNI6CTF 1.0’s rule book uses `uni6{...}`.
 
 ## Run
 

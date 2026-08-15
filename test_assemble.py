@@ -50,8 +50,11 @@ class AssembleTests(unittest.TestCase):
         self.assertEqual(result["key"], assemble.RECOVERED_KEY)
         self.assertGreaterEqual(len(result["signal"]), 3)
 
-    def test_flag_is_gna_university(self) -> None:
-        self.assertEqual(assemble.FLAG, "uni6{SRI_HARGOBINDGARH}")
+    def test_flag_from_inner_rar_images(self) -> None:
+        self.assertEqual(
+            assemble.FLAG,
+            "uni6{dalbir_singh_suhag_arup_raha_sunil_lanba_uri_surgical_strike}",
+        )
         self.assertEqual(assemble.RECOVERED_KEY, "31.278N75.779E@%Gur#Saran6*(^$Si")
 
     def test_recovered_key_fills_the_halfkey_wildcards(self) -> None:

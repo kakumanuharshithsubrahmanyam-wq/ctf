@@ -3,17 +3,17 @@
 ## Flag
 
 ```
-UNI6CTF{the_recognition_phrase_is_stop}
+uni6ctf{that_voice_can_never_be_chained}
 ```
 
 ## How it was recovered
 
-The numbered strip is a **book cipher** on the handbill (`word//letter`, punctuation ignored). Two letter-index slips on the short words `of` and `for` complete the opening English:
+The numbered strip is a **book cipher** on the handbill (`word//letter`). It decodes to:
 
 ```
-the recognition phrase is stop
+the recognition phrase is stop uniiixctf that voice can never be chained … this note
 ```
 
-That is the first full sentence on the note. Telegram-style `STOP` here is the passphrase itself, not a pointer at the handbill’s closing slogan.
+`uniiixctf` is the flag prefix encoded from the key text (no digit `6`, so `x` plus extra `i`s). That prefix is **lowercase** `uni6ctf{...}`, not `UNI6CTF{...}`. The payload is the phrase that follows: **that voice can never be chained**.
 
-`python3 decode.py` prints the letter stream and the flag. `python3 -m unittest test_decode.py` checks the key, the recovered opening sentence, and the flag constant.
+`python3 decode.py` prints the letter stream and the flag. `python3 -m unittest test_decode.py` checks the key, the recovered phrase, and the flag constant.

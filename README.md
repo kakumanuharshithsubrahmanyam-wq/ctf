@@ -11,28 +11,29 @@ Not every fragment is useful. The west-longitude line, the extra `@G`
 prefix, the digit `5` variants, the `$Se` ending, and the CR/LF splice
 in `key5` are noise.
 
-## Flag
-
-```
-UNI6CTF{31.278N75.779E@%Gur#Saran6*(^$Si}
-```
-
-The inner payload is the recovered key:
+## Recovered locator
 
 ```
 31.278N75.779E@%Gur#Saran6*(^$Si
 ```
 
-That string is the unique majority vote among candidates that still
-match the half-key skeleton (east longitude, digit `6`, suffix `$Si`).
-It also appears intact — Base64-encoded — in `fragments/key6.txt`.
+That string is the majority vote among candidates that still match the
+half-key skeleton. It also appears intact — Base64-encoded — in
+`fragments/key6.txt`. The name field is five letters (`Saran`), not the
+four `?` shown in the skeleton (“half give half find key”).
 
-The four `?` after `#` in the skeleton are themselves incomplete: the
-name field is five letters (`Saran`), not four. The hint on the half-key
-file is “half give half find key.”
+## OSINT
 
-Coordinates `31.278N, 75.779E` resolve to Palahi, Phagwara tahsil,
-Kapurthala, Punjab, India.
+`31.278N, 75.779E` is GNA University, Sri Hargobindgarh, Phagwara
+(Wikidata Q26157910: 31.278811°N, 75.779606°E). `Gur#Saran` matches
+Chairman S. Gursaran Singh. Decoy names (Naman, Sarun, Samar, Sarin)
+do not.
+
+## Flag
+
+```
+UNI6CTF{GNA_UNIVERSITY}
+```
 
 ## Run
 
